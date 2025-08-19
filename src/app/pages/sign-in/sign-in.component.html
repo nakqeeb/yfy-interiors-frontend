@@ -1,0 +1,75 @@
+<div class="flex h-screen flex-col lg:flex-row">
+  <!-- Left Section -->
+  <div data-aos="fade-right" class="flex-1 bg-[#f3f5f7] relative">
+    <div class="flex flex-col items-center justify-center h-full">
+      <div class="absolute top-0 mt-8">
+        <app-logo></app-logo>
+      </div>
+      <img
+        src="images/chair.jpg"
+        alt="chair"
+        class="object-contain h-[430px] w-[375px] lg:h-auto lg:w-auto"
+        style="mix-blend-mode: multiply"
+      />
+    </div>
+  </div>
+
+  <!-- Right Section -->
+  <div data-aos="fade-left" class="flex-1 flex justify-center items-center px-8">
+    <form class="lg:max-w-[456px] lg:ml-0" (ngSubmit)="onSignIn()">
+      <p class="mb-6 text-[40px] font-medium leading-[44px]">Sign In</p>
+
+      <p class="inline text-[#6c7275]">
+        Don’t have an account yet?
+        <a
+          routerLink="/sign-up"
+          class="text-green font-sans font-semibold text-[#38CB89]  text-base hover:underline"
+        >
+          Sign Up
+        </a>
+      </p>
+
+      <input
+        type="text"
+        name="username"
+        placeholder="Your username or email address"
+        class="text-[#6c7275] w-full border-0 border-b border-gray-300 mt-8 pb-2 focus:border-gray-300 focus:outline-none font-sans"
+      />
+
+      <input
+        type="password"
+        name="password"
+        placeholder="Password"
+        class="text-[#6c7275] w-full border-0 border-b border-gray-300 mt-8 pb-2 focus:border-gray-300 focus:outline-none font-sans"
+      />
+
+      <div class="flex items-center mt-8">
+        <input
+          type="checkbox"
+          id="rememberMe"
+          class="border-[#6c7275] rounded-sm"
+        />
+        <label
+          for="rememberMe"
+          class="text-[#6c7275] font-sans text-base font-normal ml-3"
+        >
+          Remember me
+        </label>
+
+        <a
+          href="#"
+          class="text-primary font-sans text-base font-semibold ml-auto hover:underline"
+        >
+          Forgot password?
+        </a>
+      </div>
+
+      <button
+        type="submit"
+        class="w-full h-12 mt-8 mb-10 flex justify-center items-center rounded-lg bg-[#141718] text-white font-sans font-base font-semibold"
+      >
+        Sign In
+      </button>
+    </form>
+  </div>
+</div>

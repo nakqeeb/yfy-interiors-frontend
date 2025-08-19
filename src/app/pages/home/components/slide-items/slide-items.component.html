@@ -1,0 +1,19 @@
+<main
+  class="flex flex-col justify-between bg-white overflow-hidden mt-8 mb-8 mx-8 2xl:mx-60"
+>
+  <div class="flex overflow-x-scroll">
+    @for (item of productSlider; track item.id) {
+    <app-product
+      data-aos="flip-right"
+      data-aos-duration="1000"
+      [img]="item.img"
+      [title]="item.title"
+      [price]="item.price"
+      [discountPrice]="item.discountPrice"
+    >
+    </app-product>
+    } @empty {
+    <p class="p-4 text-center w-full">No products available.</p>
+    }
+  </div>
+</main>

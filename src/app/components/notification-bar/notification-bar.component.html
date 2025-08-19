@@ -1,0 +1,31 @@
+@if (isVisible) {
+<div
+  @fadeUp
+  class="sticky top-0 z-50 w-full h-10 flex justify-center items-center py-2 bg-[#f3f5f7]"
+>
+  <img
+    src="images/ticket-percent.svg"
+    alt="ticket-percent"
+    class="w-4 h-4 mr-2 sm:w-6 sm:h-6 sm:mr-3"
+  />
+
+  <p class="text-xs font-sans font-semibold mr-3 sm:text-sm">
+    30% off storewide — Limited time!
+  </p>
+
+  <a
+    routerLink="/shop"
+    class="border-b border-Blue hidden sm:flex items-center"
+  >
+    <p class="font-sans font-medium text-Blue text-sm">Shop Now</p>
+    <img src="images/arrow-right-blue.svg" alt="arrow right" class="ml-1" />
+  </a>
+
+  <img
+    src="images/close.svg"
+    alt="close"
+    class="w-4 h-4 absolute right-0 mr-4 sm:w-5 sm:h-5 cursor-pointer"
+    (click)="handleClose()"
+  />
+</div>
+}

@@ -1,0 +1,62 @@
+<section
+  data-aos="fade-left"
+  data-aos-easing="ease-in-sine"
+  class="mt-10 mx-8 2xl:mx-60"
+>
+  <div class="flex container flex-col sm:flex-row">
+    <div class="w-1/2 h-auto bg-[#f3f5f7] mr-4 max-sm:w-full max-sm:mb-4">
+      <div class="m-4">
+        <h5 class="font-medium max-sm:text-[28px] lg:text-[32px]">
+          Living Room
+        </h5>
+        <app-button-text text="Shop Now" />
+      </div>
+      <div class="flex justify-center">
+        <img
+          src="images/chair.jpg"
+          alt="chair"
+          class="max-sm:w-4/5"
+          [style.mixBlendMode]="'multiply'"
+        />
+      </div>
+    </div>
+
+    <div class="w-1/2 flex flex-col max-sm:w-full">
+      <div class="h-1/2 bg-[#f3f5f7] flex justify-between mb-4">
+        <div class="flex justify-end items-end">
+          <div class="cotainer m-4">
+            <h5 class="max-sm:text-[28px] lg:text-[32px]">Bedroom</h5>
+            <app-button-text text="Shop Now" />
+          </div>
+        </div>
+
+        <div class="flex justify-center items-center">
+          <img
+            src="images/drawer.jpg"
+            alt="drawer"
+            [style.mixBlendMode]="'multiply'"
+            class="w-4/5 m-auto"
+          />
+        </div>
+      </div>
+
+      <div class="h-1/2 bg-[#f3f5f7] flex justify-between">
+        <div class="flex justify-end items-end">
+          <div class="cotainer m-4">
+            <h5 class="max-sm:text-[28px] lg:text-[32px]">Kitchen</h5>
+            <app-button-text text="Shop Now" />
+          </div>
+        </div>
+
+        <div class="container">
+          <img
+            src="images/toaster.jpg"
+            alt="toaster"
+            [style.mixBlendMode]="'multiply'"
+            class="w-4/5 m-auto"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

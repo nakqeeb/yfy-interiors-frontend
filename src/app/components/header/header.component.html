@@ -1,0 +1,196 @@
+<!-- <nav class="container block w-full px-4 py-2 mx-auto bg-white lg:px-20 lg:py-3">
+  <div class="container flex flex-wrap items-center justify-between mx-auto text-slate-800">
+    <a href="#" class="mr-4 block cursor-pointer py-1.5 text-base text-slate-800 font-semibold">
+      YFY Interiors
+    </a>
+
+    <div class="hidden lg:block">
+      <ul class="flex flex-col gap-2 mt-2 mb-4 lg:mb-0 lg:mt-0 lg:flex-row lg:items-center lg:gap-6">
+        <li class="flex items-center p-1 text-sm gap-x-2 text-slate-600">
+          <fa-icon [icon]="faHome" />
+
+          <a href="#" class="flex items-center">
+            Home
+          </a>
+        </li>
+        <li class="flex items-center p-1 text-sm gap-x-2 text-slate-600">
+          <fa-icon [icon]="faShop" />
+
+          <a href="#" class="flex items-center">
+            Shop
+          </a>
+        </li>
+        <li class="flex items-center p-1 text-sm gap-x-2 text-slate-600">
+          <fa-icon [icon]="faBlog" />
+
+          <a href="#" class="flex items-center">
+            Blog
+          </a>
+        </li>
+        <li
+        class="flex items-center p-1 text-sm gap-x-2 text-slate-600">
+          <fa-icon [icon]="faMessage" />
+
+          <a href="#" class="flex items-center">
+            Contact Us
+          </a>
+        </li>
+      </ul>
+    </div>
+    <button class="relative ml-auto h-6 max-h-[40px] w-6 max-w-[40px] select-none rounded-lg text-center align-middle text-xs font-medium uppercase text-inherit transition-all hover:bg-transparent focus:bg-transparent active:bg-transparent disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none lg:hidden" type="button">
+      <span class="absolute transform -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </span>
+    </button>
+  </div>
+</nav> -->
+
+<nav data-aos="fade-down"
+  class="container mx-auto z-40 bg-white h-[60px] flex justify-between items-center 2xl:mx-60"
+>
+  <!-- Overlay for mobile -->
+  <div
+    class="fixed top-0 left-0 w-full h-full bg-gray-500 bg-opacity-50"
+    [class.hidden]="!isMenuOpen"
+    (click)="closeMenu()"
+  ></div>
+
+  <!-- Left side: menu + logo -->
+  <div class="flex">
+    <img
+      src="images/menu.svg"
+      alt="menu"
+      class="mr-1 md:hidden cursor-pointer"
+      (click)="toggleMenu()"
+    />
+    <app-logo></app-logo>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div
+    class="w-full flex flex-col absolute top-0 -left-8 bg-white py-6 px-6 text-chinese-black font-sans text-sm font-medium md:hidden"
+    [ngStyle]="{
+      transform: isMenuOpen ? 'translateX(0)' : 'translateX(-110%)',
+      transition: 'transform 0.3s ease-in-out'
+    }"
+  >
+    <img
+      src="images/line.svg"
+      alt="close"
+      class="w-6 absolute right-0 mr-6 cursor-pointer"
+      (click)="closeMenu()"
+    />
+
+    <app-logo></app-logo>
+
+    <!-- Search -->
+    <div class="flex border rounded-md border-[#6c7275] mt-4">
+      <img src="images/search.svg" alt="search" class="w-6 ml-4" />
+      <input
+        type="text"
+        name="search"
+        placeholder="Search"
+        class="w-3/4 border-transparent focus:border-transparent focus:ring-0"
+      />
+    </div>
+
+    <!-- Links -->
+    <a
+      routerLink="/3legant-E-Commerce/"
+      class="py-4 border-b border-bright-gray"
+      >Home</a
+    >
+    <a
+      routerLink="/3legant-E-Commerce/shop"
+      class="py-4 border-b border-bright-gray"
+      >Shop</a
+    >
+    <a
+      routerLink="/3legant-E-Commerce/product"
+      class="py-4 border-b border-bright-gray"
+      >Product</a
+    >
+    <a
+      routerLink="/3legant-E-Commerce/contact"
+      class="py-4 border-b border-bright-gray"
+      >Contact Us</a
+    >
+
+    <!-- Cart -->
+    <div class="flex justify-between mt-40 py-4 border-b border-bright-gray">
+      <p>Cart</p>
+      <div class="flex items-center">
+        <img src="images/shoppingBag.svg" alt="shopping bag" class="mr-1" />
+        <div
+          class="w-5 h-5 bg-primary rounded-full text-white text-center font-sans font-bold text-sm"
+        >
+          2
+        </div>
+      </div>
+    </div>
+
+    <!-- Wishlist -->
+    <div class="flex justify-between py-4 border-b border-bright-gray">
+      <p>Wishlist</p>
+      <div class="flex items-center">
+        <img src="images/heart.svg" alt="heart" class="mr-1" />
+        <div
+          class="w-5 h-5 bg-primary rounded-full text-white text-center font-sans font-bold text-sm"
+        >
+          2
+        </div>
+      </div>
+    </div>
+
+    <!-- Sign In -->
+    <a
+      routerLink="/3legant-E-Commerce/"
+      class="w-full h-12 mt-8 mb-10 flex justify-center items-center rounded-lg bg-primary text-white font-sans font-base font-semibold"
+    >
+      Sign In
+    </a>
+
+    <!-- Social Icons -->
+    <div class="flex items-center">
+      <img src="images/instagramB.svg" alt="instagram" class="cursor-pointer" />
+      <img
+        src="images/facebookB.svg"
+        alt="facebook"
+        class="cursor-pointer mx-4"
+      />
+      <img src="images/youtubeB.svg" alt="youtube" class="cursor-pointer" />
+    </div>
+  </div>
+
+  <!-- Desktop Menu -->
+  <div
+    class="text-[#6c7275] font-space-grotesk text-sm font-medium hidden md:block"
+  >
+    <a routerLink="/3legant-E-Commerce/" class="mr-10 text-chinese-black"
+      >Home</a
+    >
+    <a routerLink="/3legant-E-Commerce/shop" class="mr-10">Shop</a>
+    <a routerLink="/3legant-E-Commerce/product" class="mr-10">Product</a>
+    <a routerLink="/3legant-E-Commerce/contact">Contact Us</a>
+  </div>
+
+  <!-- Right Side -->
+  <div class="flex justify-center items-center">
+    <img src="images/search.svg" alt="search" class="mr-4 hidden md:block" />
+    <a routerLink="/3legant-E-Commerce/sign-in">
+      <img
+        src="images/userCircle.svg"
+        alt="user circle"
+        class="mr-4 hidden md:block"
+      />
+    </a>
+    <img src="images/shoppingBag.svg" alt="shopping bag" class="mr-4" />
+    <div
+      class="w-5 h-5 bg-primary rounded-full text-white text-center font-sans font-bold text-sm"
+    >
+      2
+    </div>
+  </div>
+</nav>

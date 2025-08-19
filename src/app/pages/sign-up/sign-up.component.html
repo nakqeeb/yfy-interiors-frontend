@@ -1,0 +1,90 @@
+<div class="flex h-screen flex-col lg:flex-row">
+  <!-- Left Side (Logo + Image) -->
+  <div data-aos="fade-right" class="flex-1 bg-[#f3f5f7] relative">
+    <div class="flex flex-col items-center justify-center h-full">
+      <div class="absolute top-0 mt-8">
+        <app-logo></app-logo>
+      </div>
+      <img
+        src="images/chair.jpg"
+        alt="chair"
+        class="object-contain h-[430px] w-[375px] lg:h-auto lg:w-auto"
+        style="mix-blend-mode: multiply"
+      />
+    </div>
+  </div>
+
+  <!-- Right Side (Form) -->
+  <div data-aos="fade-left" class="flex-1 flex justify-center items-center px-8">
+    <form class="lg:max-w-[456px] lg:ml-0">
+      <h4 class="font-sans mb-6 text-[40px] font-medium leading-[44px]">Sign up</h4>
+      <p class="inline font-sans text-[#6c7275]">
+        Already have an account?
+        <a
+          routerLink="/3legant-E-Commerce/sign-in"
+          class="text-green font-sans font-semibold text-[#38CB89] text-base hover:underline"
+        >
+          Sign in
+        </a>
+      </p>
+
+      <!-- Inputs -->
+      <input
+        type="text"
+        name="name"
+        placeholder="Your name"
+        class="text-[#6c7275] w-full border-0 border-b border-gray-300 mt-8 pb-2 focus:border-gray-300 focus:outline-none font-sans"
+      />
+      <input
+        type="text"
+        name="username"
+        placeholder="Username"
+        class="text-[#6c7275] w-full border-0 border-b border-gray-300 mt-8 pb-2 focus:border-gray-300 focus:outline-none font-sans"
+      />
+      <input
+        type="email"
+        name="email"
+        placeholder="Email address"
+        class="text-[#6c7275] w-full border-0 border-b border-gray-300 mt-8 pb-2 focus:border-gray-300 focus:outline-none font-sans"
+      />
+      <input
+        type="password"
+        name="password"
+        placeholder="Password"
+        class="text-[#6c7275] w-full border-0 border-b border-gray-300 mt-8 pb-2 focus:border-gray-300 focus:outline-none font-sans"
+      />
+
+      <!-- Checkbox -->
+      <div class="flex items-center justify-start mt-8">
+        <input
+          type="checkbox"
+          id="agree"
+          class="border-[#6c7275] rounded-sm focus:border-[#6c7275]"
+        />
+        <label
+          for="agree"
+          class="text-[#6c7275] font-sans font-base text-sm ml-3"
+        >
+          I agree with
+          <span
+            class="text-black font-sans font-semibold cursor-pointer hover:underline"
+            >Privacy Policy</span
+          >
+          and
+          <span
+            class="text-black font-sans font-semibold cursor-pointer hover:underline"
+            >Terms of Use</span
+          >
+        </label>
+      </div>
+
+      <!-- Submit Button -->
+      <a
+        routerLink="/3legant-E-Commerce/"
+        class="w-full h-12 mt-8 mb-10 flex justify-center items-center rounded-lg bg-[#141718] text-white font-sans font-base font-semibold"
+      >
+        Sign Up
+      </a>
+    </form>
+  </div>
+</div>

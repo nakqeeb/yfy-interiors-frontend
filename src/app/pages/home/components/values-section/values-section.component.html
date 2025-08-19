@@ -1,0 +1,24 @@
+<section class="mt-12 mx-8 2xl:mx-60">
+  <div class="grid grid-cols-2 gap-2 lg:grid-cols-4 lg:gap-6">
+    @for (value of values; let i = $index; track value.id) {
+    <div
+      [attr.data-aos]="i % 2 === 0 ? 'fade-up' : 'fade-down'"
+      class="bg-[#f3f5f7] w-full"
+    >
+      <div class="mx-4 my-8 lg:mx-8 lg:my-12">
+        <img [src]="value.img" alt="{{ value.title }}" />
+        <p
+          class="font-sans text-sm font-normal text-chinese-black mt-4 lg:text-xl lg:font-medium"
+        >
+          {{ value.title }}
+        </p>
+        <p class="font-sans text-sm text-[#6c7275] mt-2">
+          {{ value.desc }}
+        </p>
+      </div>
+    </div>
+    } @empty {
+    <p class="col-span-2 text-center text-gray-500">No values to display.</p>
+    }
+  </div>
+</section>
